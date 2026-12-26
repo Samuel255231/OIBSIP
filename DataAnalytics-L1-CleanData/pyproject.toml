@@ -1,0 +1,20 @@
+[project]
+name = "dataanalytics-l1-cleandata"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Samuel255231", email = "rakotonandrasanasamuel5@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "jupyter>=1.1.1",
+    "numpy>=2.4.6",
+    "pandas>=3.1.2",
+]
+
+[project.scripts]
+dataanalytics-l1-cleandata = "dataanalytics_l1_cleandata:main"
+
+[tool.uv]
+package=false
